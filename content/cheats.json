@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "cheats": [
   {
    "id": "gta3_full_health",
@@ -4648,6 +4648,26 @@
    "verified": true,
    "storyOnly": true,
    "added": "2026-11-19"
+  },
+  {
+   "id": "vi_raise_wanted",
+   "game": "vi",
+   "name": "Raise Wanted Level",
+   "effect": "Raises your wanted level",
+   "category": "world",
+   "combo": [
+    "LEFT",
+    "DOWN",
+    "RIGHT",
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "UP"
+   ],
+   "warning": "Unlock: Lose a 3-star wanted level 50 times. Press Up to open the phone, hold L1 + R1 (LB + RB on Xbox), then enter the arrows.",
+   "verified": true,
+   "storyOnly": true,
+   "added": "2026-11-30"
   },
   {
    "id": "vi_max_ammo",
