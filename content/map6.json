@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "prelaunch": false,
  "image": "",
  "size": 1024,
@@ -17938,6 +17938,22 @@
    "x": 503.1,
    "y": 387.4,
    "tip": ""
+  },
+  {
+   "id": "g6_area_mount_kalaga",
+   "name": "Mount Kalaga",
+   "cat": "area",
+   "x": 405,
+   "y": 313,
+   "tip": "The big mountain and national park in the north."
+  },
+  {
+   "id": "g6_area_the_keys",
+   "name": "The Keys",
+   "cat": "area",
+   "x": 335,
+   "y": 700,
+   "tip": "The island chain off the south coast."
   }
  ]
 }
