@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "prelaunch": false,
  "image": "",
  "size": 1024,
@@ -14159,8 +14159,7 @@
    "cat": "flamingo",
    "x": 289.56,
    "y": 493.81,
-   "tip": "Under the east side of the bridge.",
-   "locked": true
+   "tip": "Under the east side of the bridge."
   },
   {
    "id": "g6_card-vice-city-narcos-022",
@@ -14276,8 +14275,7 @@
    "cat": "flamingo",
    "x": 408.84,
    "y": 386.66,
-   "tip": "",
-   "locked": true
+   "tip": ""
   },
   {
    "id": "g6_waink-curiosity-049",
@@ -14509,8 +14507,7 @@
    "cat": "flamingo",
    "x": 447.84,
    "y": 352.66,
-   "tip": "Lying next to the old boat.",
-   "locked": true
+   "tip": "Lying next to the old boat."
   },
   {
    "id": "g6_card-vice-city-club-de-futbol-018",
@@ -14689,8 +14686,7 @@
    "cat": "flamingo",
    "x": 503.53,
    "y": 444.47,
-   "tip": "On the rooftop of the Art District building with the Nola clothes shop; use the ramp to the east. Among a few other flamingos.",
-   "locked": true
+   "tip": "On the rooftop of the Art District building with the Nola clothes shop; use the ramp to the east. Among a few other flamingos."
   },
   {
    "id": "g6_card-liberty-city-wrath-019",
@@ -14822,8 +14818,7 @@
    "cat": "flamingo",
    "x": 361.09,
    "y": 505.16,
-   "tip": "Right in front of the restrooms.",
-   "locked": true
+   "tip": "Right in front of the restrooms."
   },
   {
    "id": "g6_safe-104",
@@ -14867,8 +14862,7 @@
    "cat": "flamingo",
    "x": 364.88,
    "y": 261.62,
-   "tip": "$200 of cocaine.",
-   "locked": true
+   "tip": "$200 of cocaine."
   },
   {
    "id": "g6_meteorite-092",
@@ -14911,8 +14905,7 @@
    "cat": "flamingo",
    "x": 330.78,
    "y": 359.75,
-   "tip": "On the west side of the small island. Beware of alligators.",
-   "locked": true
+   "tip": "On the west side of the small island. Beware of alligators."
   },
   {
    "id": "g6_meteorite-094",
@@ -15008,8 +15001,7 @@
    "cat": "flamingo",
    "x": 416.53,
    "y": 250.06,
-   "tip": "Two cocaine flamingos.",
-   "locked": true
+   "tip": "Two cocaine flamingos."
   },
   {
    "id": "g6_hidden-package-179",
@@ -15026,8 +15018,7 @@
    "cat": "flamingo",
    "x": 512.5,
    "y": 563.59,
-   "tip": "",
-   "locked": true
+   "tip": ""
   },
   {
    "id": "g6_clothing-075",
@@ -15502,8 +15493,7 @@
    "cat": "flamingo",
    "x": 345.34,
    "y": 259.28,
-   "tip": "On the beach near the container.",
-   "locked": true
+   "tip": "On the beach near the container."
   },
   {
    "id": "g6_hidden-package-184",
@@ -15529,8 +15519,7 @@
    "cat": "flamingo",
    "x": 483.47,
    "y": 473.5,
-   "tip": "In front of the white house.",
-   "locked": true
+   "tip": "In front of the white house."
   },
   {
    "id": "g6_magazine-099",
@@ -15627,8 +15616,7 @@
    "cat": "flamingo",
    "x": 457.12,
    "y": 482.94,
-   "tip": "On the edge of the river.",
-   "locked": true
+   "tip": "On the edge of the river."
   },
   {
    "id": "g6_clothing-077",
@@ -15644,8 +15632,7 @@
    "cat": "flamingo",
    "x": 489.47,
    "y": 482.25,
-   "tip": "By the garbage bins.",
-   "locked": true
+   "tip": "By the garbage bins."
   },
   {
    "id": "g6_marina-016",
@@ -15670,8 +15657,7 @@
    "cat": "flamingo",
    "x": 453.75,
    "y": 579.94,
-   "tip": "In front of the house.",
-   "locked": true
+   "tip": "In front of the house."
   },
   {
    "id": "g6_safe-113",
@@ -15697,8 +15683,7 @@
    "cat": "flamingo",
    "x": 427.75,
    "y": 614.5,
-   "tip": "In front of the house.",
-   "locked": true
+   "tip": "In front of the house."
   },
   {
    "id": "g6_waink-curiosity-066",
@@ -15741,8 +15726,7 @@
    "cat": "flamingo",
    "x": 494.38,
    "y": 479.91,
-   "tip": "Behind the fence by the road.",
-   "locked": true
+   "tip": "Behind the fence by the road."
   },
   {
    "id": "g6_magazine-103",
@@ -15785,8 +15769,7 @@
    "cat": "flamingo",
    "x": 300.78,
    "y": 392.22,
-   "tip": "Next to a trailer.",
-   "locked": true
+   "tip": "Next to a trailer."
   },
   {
    "id": "g6_hunting-014",
@@ -15889,8 +15872,7 @@
    "cat": "flamingo",
    "x": 472.06,
    "y": 512.81,
-   "tip": "Two flamingos in front of the house: the right one.",
-   "locked": true
+   "tip": "Two flamingos in front of the house: the right one."
   },
   {
    "id": "g6_safe-118",
@@ -15907,8 +15889,7 @@
    "cat": "flamingo",
    "x": 422.5,
    "y": 420.53,
-   "tip": "Several are floating in the water: only one is real (white with a black beak).",
-   "locked": true
+   "tip": "Several are floating in the water: only one is real (white with a black beak)."
   },
   {
    "id": "g6_cocaine-flamingo-020",
@@ -15916,8 +15897,7 @@
    "cat": "flamingo",
    "x": 391.81,
    "y": 469.78,
-   "tip": "On a small island.",
-   "locked": true
+   "tip": "On a small island."
   },
   {
    "id": "g6_hidden-package-197",
@@ -15988,8 +15968,7 @@
    "cat": "flamingo",
    "x": 423.59,
    "y": 486.25,
-   "tip": "In front of Zotico's Bar.",
-   "locked": true
+   "tip": "In front of Zotico's Bar."
   },
   {
    "id": "g6_hidden-package-193",
@@ -16057,8 +16036,7 @@
    "cat": "flamingo",
    "x": 524.38,
    "y": 436.44,
-   "tip": "A flamingo floaty with cocaine underneath.",
-   "locked": true
+   "tip": "A flamingo floaty with cocaine underneath."
   },
   {
    "id": "g6_magazine-104",
@@ -16092,8 +16070,7 @@
    "cat": "flamingo",
    "x": 428.62,
    "y": 378.41,
-   "tip": "At the front left corner of the house's porch.",
-   "locked": true
+   "tip": "At the front left corner of the house's porch."
   },
   {
    "id": "g6_clothing-078",
@@ -16144,8 +16121,7 @@
    "cat": "flamingo",
    "x": 391.97,
    "y": 469.78,
-   "tip": "Next to a chair.",
-   "locked": true
+   "tip": "Next to a chair."
   },
   {
    "id": "g6_meteorite-102",
@@ -16180,8 +16156,7 @@
    "cat": "flamingo",
    "x": 431.69,
    "y": 259.25,
-   "tip": "Use Focus to find the breakable flamingo with drugs among the plastic ones.",
-   "locked": true
+   "tip": "Use Focus to find the breakable flamingo with drugs among the plastic ones."
   },
   {
    "id": "g6_hidden-package-200",
@@ -16368,8 +16343,7 @@
    "cat": "flamingo",
    "x": 400.94,
    "y": 306.56,
-   "tip": "Behind the waterfall at the wooden bridge, on a ledge to the left.",
-   "locked": true
+   "tip": "Behind the waterfall at the wooden bridge, on a ledge to the left."
   },
   {
    "id": "g6_safe-120",
@@ -17510,8 +17484,7 @@
    "cat": "flamingo",
    "x": 423,
    "y": 489.44,
-   "tip": "South of the bathroom.",
-   "locked": true
+   "tip": "South of the bathroom."
   },
   {
    "id": "g6_hidden-package-199",
@@ -17536,8 +17509,7 @@
    "cat": "flamingo",
    "x": 532.09,
    "y": 320.69,
-   "tip": "Between the two water holes.",
-   "locked": true
+   "tip": "Between the two water holes."
   },
   {
    "id": "g6_cocaine-flamingo-026",
@@ -17545,8 +17517,7 @@
    "cat": "flamingo",
    "x": 293.22,
    "y": 493.44,
-   "tip": "Outside the shop by the road: use Focus to see it.",
-   "locked": true
+   "tip": "Outside the shop by the road: use Focus to see it."
   },
   {
    "id": "g6_hidden-package-205",
@@ -17563,8 +17534,7 @@
    "cat": "flamingo",
    "x": 362.75,
    "y": 605.31,
-   "tip": "To the right of the front door.",
-   "locked": true
+   "tip": "To the right of the front door."
   },
   {
    "id": "g6_meteorite-112",
@@ -17581,8 +17551,7 @@
    "cat": "flamingo",
    "x": 468.69,
    "y": 584.59,
-   "tip": "On Emory Ave.",
-   "locked": true
+   "tip": "On Emory Ave."
   },
   {
    "id": "g6_magazine-112",
@@ -17706,8 +17675,7 @@
    "cat": "flamingo",
    "x": 351.31,
    "y": 622.22,
-   "tip": "At the side of the alley by the candy shop.",
-   "locked": true
+   "tip": "At the side of the alley by the candy shop."
   },
   {
    "id": "g6_hidden-package-210",
@@ -17724,8 +17692,7 @@
    "cat": "flamingo",
    "x": 499.38,
    "y": 487,
-   "tip": "Take the elevator in the building up to the chess game.",
-   "locked": true
+   "tip": "Take the elevator in the building up to the chess game."
   },
   {
    "id": "g6_magazine-114",

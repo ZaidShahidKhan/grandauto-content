@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "categories": [
   {
    "id": "vi_col_card",
@@ -9371,8 +9371,8 @@
    "id": "vi_col_flamingo",
    "label": "GTA 6 cocaine flamingos",
    "icon": "collectibles",
-   "locked": true,
-   "sub": "Hidden flamingos.",
+   "locked": false,
+   "sub": "Free taster: hidden flamingos to hunt.",
    "items": [
     {
      "id": "g6_cocaine-flamingo-003",
